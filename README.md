@@ -4,9 +4,7 @@
 
 An end-to-end business intelligence project analyzing e-commerce sales performance, profitability, discount strategies, and product-level performance using Tableau.
 
-## 📊 Interactive Dashboard
 
-**[View the Live Tableau Dashboard](https://public.tableau.com/views/E-CommerceSalesProfitabilityAnalysis_17947533155400/Dashboard1)**
 
 ## 📈 Executive Summary
 
